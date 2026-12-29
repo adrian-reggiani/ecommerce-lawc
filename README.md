@@ -1,14 +1,23 @@
-# ecommerce-lawc
-Proyecto de e-commerce para Laboratorio de Aplicaciones Web Cliente
+# E-commerce LAWC
 
+Tienda online desarrollada en equipo para Laboratorio de Aplicaciones Web Cliente (ISTEA).
 
-TECNOLOGIAS:
+**[▶ Ver la tienda](https://adrian-reggiani.github.io/ecommerce-lawc/)**
 
--HTML5: estructura de la página web.
--CSS3: estilos personalizados y diseño responsive.
--JavaScript (ES6+): lógica de la aplicación y generación dinámica de productos.
--Bootstrap 6 Alpha: componentes visuales y diseño adaptable.
--Fake Store API: API externa utilizada para obtener los productos.
--Fetch API: solicitudes HTTP para obtener los datos de los productos.
--Git y GitHub: control de versiones y trabajo colaborativo.
--GitHub Desktop: gestión del repositorio y sincronización de cambios.
+## Funcionalidades
+- Listado de productos desde una API y detalle en modal
+- Buscador en tiempo real y filtro por categorías
+- Carrito lateral con cantidades y total, guardado en Local Storage
+- Formulario de envío con validaciones
+- Diseño responsive
+
+## Mi aporte
+- Tarjetas de productos y modal de detalle
+- Carrito lateral y acumulación de cantidades
+- Buscador, categorías y notificaciones
+
+## Tecnologías
+HTML5, CSS3, JavaScript (ES6+), Bootstrap 5.3.8, Fake Store API, Git y GitHub
+
+## Equipo
+Adrián Reggiani y [Tomás Torres](https://github.com/tomastorres-istea)
